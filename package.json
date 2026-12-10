@@ -1,0 +1,23 @@
+{
+  "name": "cicd-project",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/ASSIKPAIzandine-dev/cicd-project#readme",
+  "bugs": {
+    "url": "https://github.com/ASSIKPAIzandine-dev/cicd-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ASSIKPAIzandine-dev/cicd-project.git"
+  },
+  "license": "ISC",
+  "author": "ASSIKPA Izandine",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

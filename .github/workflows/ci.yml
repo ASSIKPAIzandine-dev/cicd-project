@@ -1,0 +1,17 @@
+# push main
+# 1.lance le test
+# 2.build
+# 3.push sur docker hub
+
+# declencheurs
+on:
+  push:
+      branches: ['main']
+# jobs
+jobs:
+    build:
+        runs-on: ubuntu-slim
+        steps:
+            #steps
+            name: Example
+            run: "echo CLI"
