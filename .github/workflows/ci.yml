@@ -9,8 +9,8 @@ on:
       branches: ['main']
 # jobs
 jobs:
-    #job build
-    build:
+    #job build/example_job
+    example_job:
         #env de travail
         runs-on: ubuntu-slim
         steps:
