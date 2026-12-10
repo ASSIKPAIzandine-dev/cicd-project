@@ -23,5 +23,8 @@ jobs:
             run: ip a
     test_api: 
         steps:
+            #1 ETAPE: 1- recuperer le projet dans le runner 
+          - uses: actions/checkout@v4
+            #2- lancer le test
           - name: "Test api endpoints"
             run: node test.js
