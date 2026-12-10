@@ -9,9 +9,11 @@ on:
       branches: ['main']
 # jobs
 jobs:
+    #job build
     build:
+        #env de travail
         runs-on: ubuntu-slim
         steps:
-            #steps
-            name: Example
-            run: "echo CLI"
+            #steps example
+          - name: Example
+            run: echo "MY CI " 
