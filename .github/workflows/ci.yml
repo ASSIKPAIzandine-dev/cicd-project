@@ -21,3 +21,7 @@ jobs:
           # step 2
           - name: Show ip 
             run: ip a
+    test_api: 
+        steps:
+          - name: "Test api endpoints"
+            run: node test.js
