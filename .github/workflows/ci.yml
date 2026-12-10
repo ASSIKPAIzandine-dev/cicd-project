@@ -14,17 +14,18 @@ jobs:
         #env de travail
         runs-on: ubuntu-slim
         steps:
-            #steps example
-            #step 1
+          #steps example
+          #step 1
           - name: Example
             run: echo "MY CI " 
           # step 2
           - name: Show ip 
             run: ip a
-    test_api: 
+    test_api:
+        runs-on: ubuntu-slim
         steps:
-            #1 ETAPE: 1- recuperer le projet dans le runner 
+          #1 ETAPE: 1- recuperer le projet dans le runner 
           - uses: actions/checkout@v4
-            #2- lancer le test
+          #2- lancer le test
           - name: "Test api endpoints"
             run: node test.js
