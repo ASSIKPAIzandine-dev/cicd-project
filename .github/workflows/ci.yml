@@ -29,3 +29,12 @@ jobs:
           #2- lancer le test
           - name: "Test api endpoints"
             run: node test.js
+    #construire l'image 
+    build_docker_image:
+        runs-on: ubuntu-slim
+        steps:
+          - uses: actions/checkout@v4
+          - name: "verifier la validatité de dockerfile"
+            run: docker build --check .
+          - name: Construre l'image docker
+            run: docker build -t api:v1 .
