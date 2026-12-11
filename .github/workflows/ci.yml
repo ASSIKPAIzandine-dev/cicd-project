@@ -37,7 +37,7 @@ jobs:
           - name: "verifier la validatité de dockerfile"
             run: docker build --check .
           - name: Construre l'image docker
-            run: docker build -t api:v1 .
+            run: docker build -t izandine/api:v1 .
           
           - name: "3.se connecter à docker action"
             uses: docker/login-action@v4
