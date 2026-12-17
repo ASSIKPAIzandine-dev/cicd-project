@@ -34,6 +34,8 @@ jobs:
         runs-on: ubuntu-slim
         steps:
           - uses: actions/checkout@v4
+            with: 
+                dockerfile: Dockerfile
           - name: "verifier la validatité de dockerfile"
             run: docker build --check .
           - name: Construre l'image docker
@@ -47,3 +49,4 @@ jobs:
           - name: "4.pouser image docker sur docker hub"
             run: docker push izandine/api:v1 
             
+
